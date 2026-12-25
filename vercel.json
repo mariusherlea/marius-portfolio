@@ -1,0 +1,13 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/blog",
+      "destination": "https://my-blog-frontend-lime.vercel.app/blog"
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "https://my-blog-frontend-lime.vercel.app/blog/:path*"
+    }
+  ]
+}
