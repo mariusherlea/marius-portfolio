@@ -31,7 +31,7 @@ const Contact = () => {
             <p className="subtitle max-w-[500px]">
               Looking for a reliable Full-Stack Developer? Whether you have a
               new idea, need improvements to an existing application, or want
-              to discuss a project, I'd be happy to hear from you.
+              to discuss a project, I&apos;d be happy to hear from you.
             </p>
           </div>
 
@@ -73,7 +73,7 @@ const Contact = () => {
               </h3>
 
               <p className="text-muted-foreground">
-                I'll get back to you within 24 hours.
+                I&apos;ll get back to you within 24 hours.
               </p>
             </div>
 
