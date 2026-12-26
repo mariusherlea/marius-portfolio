@@ -12,7 +12,7 @@ const Footer = () => {
           />
           {/**copyright */}
           <div className="text-muted-foreground">
-            Copyright &copy; HM. All right reserved.
+            Copyright &copy; MH. All right reserved.
           </div>
         </div>
       </div>
