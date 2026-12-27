@@ -4,12 +4,13 @@ import { Button } from "@/components/ui/button";
 import { Download, Mail, Github, Linkedin } from "lucide-react";
 
 export const metadata = {
-  title: "Resume | Marius Herlea",
+  title: "Resume | Marius Herlea - Full-Stack Developer",
   description:
-    "Resume of Marius Herlea, Full-Stack & Mobile Developer specializing in React, Next.js, React Native, TypeScript, PostgreSQL, Strapi, Prisma, and modern web technologies.",
- alternates: {
+    "Marius Herlea - Full-Stack Developer specializing in Next.js, React, TypeScript, Python, FastAPI, PostgreSQL, and fintech backend engineering.",
+  alternates: {
     canonical: "/resume",
-  },};
+  },
+};
 
 const ResumePage = () => {
   return (
@@ -18,11 +19,15 @@ const ResumePage = () => {
         <section className="mb-10 text-center xl:text-left">
           <h1 className="h1 mb-4">Resume</h1>
 
-          <p className="subtitle max-w-3xl mx-auto xl:mx-0">
-            Marius Herlea — Full-Stack Developer focused on modern SaaS,
-            eCommerce, and content platforms with Next.js, React, TypeScript,
-            Strapi, PostgreSQL, and Stripe.
-          </p>
+    <p className="text-muted-foreground leading-relaxed">
+  Full-Stack Developer with hands-on experience building
+  modern web and mobile applications, SaaS platforms, and
+  backend systems. Experienced in React, Next.js, TypeScript,
+  Python, FastAPI, PostgreSQL, SQLAlchemy, and modern API
+  architectures. Focused on scalable system design,
+  asynchronous processing, database-driven applications,
+  automated workflows, and reliable software solutions.
+</p>
 
           <div className="flex flex-col md:flex-row gap-3 mt-6 justify-center xl:justify-start">
             <a
@@ -83,30 +88,40 @@ const ResumePage = () => {
           <div className="rounded-2xl border p-6 shadow-sm">
             <h2 className="text-2xl font-bold mb-4">Technical Skills</h2>
 
-            <div className="grid md:grid-cols-2 gap-4 text-muted-foreground">
+  <div className="grid md:grid-cols-2 gap-4 text-muted-foreground">
   <p>
     <strong className="text-foreground">Frontend: </strong>
-     React, Next.js, TypeScript, JavaScript, Tailwind CSS
-  </p>
-
-  <p>
-    <strong className="text-foreground">Mobile: </strong>
-     React Native, Expo, Google Maps API
+    React, Next.js, TypeScript, JavaScript, Tailwind CSS
   </p>
 
   <p>
     <strong className="text-foreground">Backend: </strong>
-     Node.js, Strapi, REST APIs, Next.js API Routes
+    Python, FastAPI, Node.js, Strapi, REST APIs
   </p>
 
   <p>
     <strong className="text-foreground">Database: </strong>
-     PostgreSQL, Prisma, SQLite, Neon
+    PostgreSQL, SQLAlchemy, Prisma, SQLite
+  </p>
+
+  <p>
+    <strong className="text-foreground">Mobile: </strong>
+    React Native, Expo, Google Maps API
+  </p>
+
+  <p>
+    <strong className="text-foreground">Architecture: </strong>
+    Async Programming, Background Jobs, Data Pipelines
+  </p>
+
+  <p>
+    <strong className="text-foreground">Testing: </strong>
+    Pytest
   </p>
 
   <p>
     <strong className="text-foreground">Authentication: </strong>
-    NextAuth, Clerk, JWT
+    Auth.js, Clerk, JWT
   </p>
 
   <p>
@@ -121,7 +136,7 @@ const ResumePage = () => {
 
   <p>
     <strong className="text-foreground">Tools: </strong>
-    Git, GitHub, VS Code
+    Git, GitHub, VS Code, Postman
   </p>
 </div>
           </div>
@@ -131,19 +146,25 @@ const ResumePage = () => {
 
   <div className="flex flex-wrap gap-3">
     {[
-      "React",
-      "Next.js",
-      "React Native",
-      "TypeScript",
-      "PostgreSQL",
-      "Prisma",
-      "Strapi",
-      "Stripe",
-      "Google Maps",
-      "Tailwind CSS",
-      "REST APIs",
-      "Git",
-    ].map((tech) => (
+  "React",
+  "Next.js",
+  "TypeScript",
+  "Python",
+  "FastAPI",
+  "PostgreSQL",
+  "SQLAlchemy",
+  "Prisma",
+  "Strapi",
+  "React Native",
+  "Expo",
+  "AsyncIO",
+  "Pytest",
+  "REST APIs",
+  "Stripe",
+  "Google Maps",
+  "Tailwind CSS",
+  "Git",
+].map((tech) => (
       <span
         key={tech}
         className="rounded-full border px-4 py-2 text-sm font-medium"
@@ -158,6 +179,27 @@ const ResumePage = () => {
             <h2 className="text-2xl font-bold mb-4">Featured Projects</h2>
 
             <div className="space-y-6">
+              
+              <div>
+  <h3 className="text-xl font-semibold">
+    StockPilot — Financial Market Data Infrastructure
+  </h3>
+
+  <p className="text-muted-foreground mt-2">
+    An actively developed fintech backend platform built with
+    Python, FastAPI, SQLAlchemy, and PostgreSQL. Features
+    persistent import orchestration, automated historical
+    market data collection, resumable background jobs,
+    batch processing, API credit-budget management,
+    request throttling, and PostgreSQL advisory locks.
+    Integrates Twelve Data API for financial market data.
+  </p>
+
+  <p className="text-sm text-muted-foreground mt-2">
+    Status: In development · Private repository
+  </p>
+</div>
+              
               <div>
                 <h3 className="text-xl font-semibold">
                   TruckMate — Smart Navigation & POI Platform for Professional Drivers
