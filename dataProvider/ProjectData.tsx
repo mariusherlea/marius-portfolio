@@ -11,11 +11,45 @@ export type Project = {
   highlights: string[];
   tech: string[];
   live?: string;
-  github: string;
+  github?: string;
 };
 
 // ✅ Datele tale
 const projectData: Project[] = [
+  {
+  image: "/work/stockpilot.png",
+  category: "Fintech / Backend Engineering",
+  name: "StockPilot — Financial Market Data Infrastructure",
+
+  description:
+    "An actively developed fintech backend platform focused on automated financial market data collection, historical price processing, and reliable data pipeline orchestration.",
+
+  highlights: [
+    "Designed an asynchronous backend architecture using Python, FastAPI, SQLAlchemy 2.x, and PostgreSQL",
+
+    "Built a persistent import orchestration system managing historical market data imports for up to 500 active financial instruments",
+
+    "Implemented resumable background jobs with database persistence, batch processing, progress tracking, and cursor-based execution",
+
+    "Integrated Twelve Data API with verified instrument mappings and automated historical price retrieval",
+
+    "Developed API credit-budget management, request throttling, and automatic pause/resume mechanisms",
+
+    "Implemented PostgreSQL advisory locks to prevent concurrent orchestration executions",
+
+    "Created automated tests using pytest for services, orchestration, persistence, and API endpoints"
+  ],
+
+  tech: [
+    "Python 3.12",
+    "FastAPI",
+    "PostgreSQL 17",
+    "SQLAlchemy 2.x",
+    "AsyncIO",
+    "Twelve Data API",
+    "Pytest"
+  ]
+},
   {
   image: "/work/truckmate.png",
   category: "Mobile / Algorithms",
@@ -122,6 +156,8 @@ github: "https://github.com/mariusherlea/ecommerce-analytics-saas"
     // live: "https://my-blog-frontend-lime.vercel.app/",
     github: "https://github.com/mariusherlea/my-blog-frontend",
   },
+
+
 ];
 
 // ✅ Context tipat corect

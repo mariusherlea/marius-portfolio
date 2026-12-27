@@ -48,11 +48,11 @@ const qualificationsData = [
         qualification: "Front End Developer course",
         year: "2023-2024",
       },
-      {
-        university: "Alba Iulia University",
-        qualification: "Bachelor of Computer Science",
-        year: "2017-2020",
-      },
+      // {
+      //   university: "Alba Iulia University",
+      //   qualification: "Bachelor of Computer Science",
+      //   year: "2017-2020",
+      // },
       {
         university: "Alba Iulia University",
         qualification: "Bachelor of Economics",
@@ -61,18 +61,26 @@ const qualificationsData = [
     ],
   },
   {
-    title: "experience",
-    data: [
-      {
-        company: "Skillbrain-Jogga internship",
-        qualification: "Front End Developer",
-        year: "2024",
-      }, {
-  company: "Personal Projects",
-  qualification: "Full-Stack Developer",
-  year: "2024 - Present",
-}
-    ],
+   
+  title: "experience",
+  data: [
+    {
+      company: "Skillbrain - Jogga Internship",
+      qualification: "Frontend Developer",
+      year: "2024",
+    },
+    {
+      company: "Personal Projects",
+      qualification: "Full-Stack Developer",
+      year: "2024 - Present",
+    },
+    {
+      company: "StockPilot",
+      qualification: "Fintech Backend Engineering",
+      year: "2026 - Present",
+    },
+  ],
+
   },
 ];
 const skillData = [
@@ -82,30 +90,36 @@ const skillData = [
       { name: "Next.js" },
       { name: "React" },
       { name: "TypeScript" },
-      { name: "Tailwind CSS" },
+      { name: "JavaScript" },
+      { name: "Python" },
+      { name: "FastAPI" },
       { name: "PostgreSQL" },
+      { name: "SQLAlchemy" },
       { name: "Prisma ORM" },
-      { name: "StrapiCMS" },
+      { name: "Strapi CMS" },
       { name: "REST APIs" },
+      { name: "Async Programming" },
+      { name: "Database Design" },
+      { name: "Pytest" },
+      { name: "Tailwind CSS" },
       { name: "Git" },
+      { name: "Authentication" },
+      { name: "Stripe" },
       { name: "Responsive Design" },
       { name: "SEO" },
-      { name: "Authentication (Clerk)" },
-      { name: "Stripe" }     
     ],
   },
   {
     title: "tools",
     data: [
-
       { name: "VS Code", icon: Code2 },
       { name: "Vercel", icon: Globe },
       { name: "Postman", icon: Server },
+      { name: "PostgreSQL", icon: Database },
       { name: "Prisma", icon: Database },
       { name: "Stripe", icon: CreditCard },
       { name: "Git", icon: GitBranch },
       { name: "Figma", icon: Figma },
-
     ],
   },
 ];
@@ -153,8 +167,11 @@ const About = () => {
                 <TabsContent value="personal">
                   <div className="text-center xl:text-left">
                     <p className="subtitle max-w-xl mx-auto xl:mx-0">
-                     Full-Stack Developer specializing in Next.js, React, TypeScript and Strapi. I build modern, responsive web applications with REST APIs, authentication, payment integration and SEO best practices.
-                    </p>
+                    Full-Stack Developer with a strong focus on backend engineering,
+  fintech applications, and data-driven systems. I build scalable
+  applications using Next.js, React, TypeScript, Python, FastAPI,
+  and PostgreSQL, with experience in REST APIs, asynchronous
+  processing, database architecture, and automated workflows. </p>
                     {/** icons */}
                     <div className="grid xl:grid-cols-2 gap-4 mt-12">
                       {infoData.map((item, index) => (

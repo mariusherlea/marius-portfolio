@@ -99,18 +99,20 @@ const ProjectCard = ({ project }: Props) => {
             </a>
           )}
 
-          <a
-            href={project.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="
-              text-sm font-medium text-slate-700 underline
-              underline-offset-4 transition hover:text-accent
-              dark:text-white dark:hover:text-accent
-            "
-          >
-            GitHub
-          </a>
+{project.github && (
+  <a
+    href={project.github}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="
+      text-sm font-medium text-slate-700 underline
+      underline-offset-4 transition hover:text-accent
+      dark:text-white dark:hover:text-accent
+    "
+  >
+    GitHub
+  </a>
+)}
         </div>
       </div>
     </article>

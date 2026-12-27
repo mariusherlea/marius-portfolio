@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -16,15 +17,19 @@ const Work = () => {
   const projectData = useProjects();
 
   return (
-   <section className="relative mt-16 mb-12 overflow-hidden xl:mt-20 xl:mb-20">
+    <section className="relative mt-16 mb-12 overflow-hidden xl:mt-20 xl:mb-20">
       <div className="container mx-auto">
         <div className="grid items-center gap-12 xl:grid-cols-[380px_1fr]">
+
           {/* TEXT */}
           <div className="mx-auto flex w-full max-w-[400px] flex-col items-center text-center xl:mx-0 xl:items-start xl:text-left">
-            <h2 className="section-title mb-4">Latest Projects</h2>
+            <h2 className="section-title mb-4">
+              Latest Projects
+            </h2>
 
             <p className="subtitle mb-8">
-              Proud to showcase some of my latest projects.
+              Exploring full-stack development, fintech infrastructure,
+              and data-driven applications.
             </p>
 
             <Link href="/projects">
@@ -49,13 +54,14 @@ const Work = () => {
                 clickable: true,
               }}
             >
-              {projectData.slice(0, 4).map((project, index) => (
-                <SwiperSlide key={index} className="!h-auto">
+              {projectData.map((project, index) => (
+                <SwiperSlide key={project.name} className="!h-auto">
                   <ProjectCard project={project} />
                 </SwiperSlide>
               ))}
             </Swiper>
           </div>
+
         </div>
       </div>
     </section>
