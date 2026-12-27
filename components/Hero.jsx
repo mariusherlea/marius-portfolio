@@ -21,8 +21,8 @@ const specialElite = Special_Elite({
 
 const Hero = () => {
   return (
-    <section className="py-12 xl:py-24 h-[84vh] xl:pt-28 bg-hero bg-no-repeat bg-bottom bg-cover dark:bg-none">
-      <div className="container mx-auto">
+    <section className="relative min-h-[84vh] py-12 xl:py-24 xl:pt-28 bg-hero bg-no-repeat bg-bottom bg-cover dark:bg-none">
+     <div className="container mx-auto">
         <div className="flex justify-between gap-x-8">
 
           {/* TEXT */}
@@ -43,20 +43,19 @@ const Hero = () => {
               Full-Stack Developer | Next.js · React · TypeScript · Python
             </p>
 
-            <p className="leading-7 text-foreground/80">
-              I build scalable web applications, SaaS platforms, and
-              fintech backend systems, combining modern frontend
-              technologies with robust backend architecture.
-              <br /><br />
-              Experienced in developing REST APIs, asynchronous
-              services, database-driven applications, and automated
-              data processing pipelines using PostgreSQL, FastAPI,
-              SQLAlchemy, and Strapi.
-            </p>
+           <p className="leading-7 text-foreground/80 text-base md:text-lg">
+  I build scalable web applications, SaaS platforms, and
+  fintech backend systems, combining modern frontend
+  technologies with robust backend architecture.
+  <br /><br />
+  Experienced in developing REST APIs, asynchronous
+  services, database-driven applications, and automated
+  data processing pipelines using PostgreSQL, FastAPI,
+  SQLAlchemy, and Strapi.
+</p>
 
             {/* BUTTONS */}
-            <div className="flex flex-col gap-y-3 md:flex-row gap-x-3 mx-auto xl:mx-0 mb-6 mt-6">
-
+            <div className="flex flex-col items-center gap-y-3 md:flex-row md:items-center md:gap-x-3 mx-auto xl:mx-0 mb-6 mt-6">
               <Link href="/projects">
                 <Button className="gap-x-2">
                   View Projects <Send size={18} />
