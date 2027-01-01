@@ -1,6 +1,5 @@
-
+﻿
 import Form from "@/components/Form";
-import SkyScene from "@/components/SkyScene";
 import { MailIcon } from "lucide-react";
 
 export const metadata = {
@@ -21,7 +20,7 @@ const Contact = () => {
           <div className="flex flex-col justify-center">
             <div className="flex items-center gap-x-4 text-primary text-lg mb-4">
               <span className="w-[30px] h-[2px] bg-primary"></span>
-              Say Hello 👋
+              Say Hello ðŸ‘‹
             </div>
 
             <h1 className="h1 max-w-md mb-8">
@@ -33,11 +32,6 @@ const Contact = () => {
               new idea, need improvements to an existing application, or want
               to discuss a project, I&apos;d be happy to hear from you.
             </p>
-          </div>
-
-          {/* Dynamic sky */}
-          <div className="hidden xl:flex w-full items-center justify-center">
-            <SkyScene />
           </div>
         </div>
 
@@ -86,3 +80,4 @@ const Contact = () => {
 };
 
 export default Contact;
+

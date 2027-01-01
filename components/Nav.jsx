@@ -1,10 +1,11 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 
 const links = [
   { path: "/", name: "home" },
   { path: "/projects", name: "my projects" },
+  { path: "/weather", name: "weather" },
   { path: "https://www.mariusherlea.dev/blog", name: "Blog" },
   { path: "/resume", name: "Resume" },
   { path: "/contact", name: "contact" },
@@ -38,3 +39,4 @@ const Nav = ({ containerStyles, linkStyles, underLineStyles, closeNav }) => {
 };
 
 export default Nav;
+
